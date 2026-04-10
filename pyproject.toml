@@ -1,0 +1,7 @@
+[project]
+name = "pdf-flatedecode"
+version = "0.1.0"
+description = "Search for flatedecode objects in a pdf, and decode them?"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
